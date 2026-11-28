@@ -29,11 +29,11 @@ npm start
 
 **Node.js and npm Version Check**
 
-![Version Check](set1/n1-setup/screenshots/n1-version-check.png)
+![Version Check](set1/n1-setup/screenshots/n1_version-verification.png)
 
 **Finished package.json**
 
-![package.json](set1/n1-setup/screenshots/n1-package-json.png)
+![package.json](set1/n1-setup/screenshots/n1_package-json.png)
 
 **npm start Output**
 
