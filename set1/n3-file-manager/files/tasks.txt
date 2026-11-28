@@ -1,0 +1,5 @@
+This file is named tasks.text
+
+My Task:
+Create a project folder named n3-file-manager with a program that can create, read, update, and
+delete text files.

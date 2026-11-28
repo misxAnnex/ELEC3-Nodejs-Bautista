@@ -1,0 +1,4 @@
+This project is a all about:
+
+N3: File Manager with fs and path
+Topics covered: Utility modules, built-in Node.js utilities, File System module, path utilities
