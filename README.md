@@ -35,8 +35,8 @@ npm start
 
 **Screenshots:**
 
-![N1 version check](set1/n1-setup/screenshots/n1_version-verification.png)
-![N1 package.json](set1/n1-setup/screenshots/n1_package-json.png)
+![N1 version check](set1/n1-setup/screenshots/n1-version-check.png)
+![N1 package.json](set1/n1-setup/screenshots/n1-package-json.png)
 ![N1 npm start](set1/n1-setup/screenshots/n1-npm-start.png)
 
 ### N2: Modular Calculator
